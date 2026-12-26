@@ -14,12 +14,12 @@
 
 <p>
   <img alt="Backend engineering" src="https://img.shields.io/badge/BACKEND-ENGINEERING-101B32?style=flat-square&labelColor=2563EB" />
-  <img alt="Software architecture" src="https://img.shields.io/badge/SOFTWARE-ARCHITECTURE-101B32?style=flat-square&labelColor=2563EB" />
-  <img alt="System design" src="https://img.shields.io/badge/SYSTEM-DESIGN-101B32?style=flat-square&labelColor=2563EB" />
+  <img alt="Software architecture" src="https://img.shields.io/badge/SOFTWARE-ARCHITECTURE-101B32?style=flat-square&labelColor=0F766E" />
+  <img alt="System design" src="https://img.shields.io/badge/SYSTEM-DESIGN-101B32?style=flat-square&labelColor=9A6700" />
 </p>
 
 <p>
-  <img alt="Building the systems behind the experience. Think in systems. Build for maintainability." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=19&amp;duration=2800&amp;pause=1200&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=46&amp;lines=Building+systems+behind+the+experience.;Think+in+systems.;Build+for+maintainability." />
+  <img alt="Building the systems behind the experience. Think in systems. Build for maintainability." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=19&amp;duration=2800&amp;pause=1200&amp;color=B7791F&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=46&amp;lines=Building+systems+behind+the+experience.;Think+in+systems.;Build+for+maintainability." />
 </p>
 
 <p>
@@ -53,21 +53,21 @@ My interests extend beyond implementation: I'm passionate about **system design,
 
 **Backend**
 
-![PHP](https://img.shields.io/badge/PHP-101B32?style=for-the-badge&logo=php&logoColor=9DAAF5)
-![Laravel](https://img.shields.io/badge/Laravel-101B32?style=for-the-badge&logo=laravel&logoColor=FF625B)
-![REST API](https://img.shields.io/badge/REST_API-101B32?style=for-the-badge&logoColor=60A5FA)
+![PHP](https://img.shields.io/badge/PHP-5350A0?style=for-the-badge&logo=php&logoColor=FFFFFF)
+![Laravel](https://img.shields.io/badge/Laravel-B83242?style=for-the-badge&logo=laravel&logoColor=FFFFFF)
+![REST API](https://img.shields.io/badge/REST_API-0F766E?style=for-the-badge)
 
 **Databases**
 
-![MySQL](https://img.shields.io/badge/MySQL-101B32?style=for-the-badge&logo=mysql&logoColor=60A5FA)
+![MySQL](https://img.shields.io/badge/MySQL-1E5676?style=for-the-badge&logo=mysql&logoColor=E0F2FE)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-101B32?style=for-the-badge&logo=postgresql&logoColor=7CB7FF)
 
 **Frontend**
 
-![HTML5](https://img.shields.io/badge/HTML5-101B32?style=for-the-badge&logo=html5&logoColor=FF875E)
-![CSS3](https://img.shields.io/badge/CSS3-101B32?style=for-the-badge&logo=css&logoColor=60A5FA)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-101B32?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![JavaScript](https://img.shields.io/badge/JavaScript-101B32?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-A9441B?style=for-the-badge&logo=html5&logoColor=FFFFFF)
+![CSS3](https://img.shields.io/badge/CSS3-1D4ED8?style=for-the-badge&logo=css&logoColor=FFFFFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0E7490?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF)
+![JavaScript](https://img.shields.io/badge/JavaScript-8A6000?style=for-the-badge&logo=javascript&logoColor=FDE047)
 
 **Tools & workflow**
 
@@ -78,10 +78,10 @@ My interests extend beyond implementation: I'm passionate about **system design,
 
 **Engineering & architecture**
 
-![System Design](https://img.shields.io/badge/System_Design-101B32?style=for-the-badge&logoColor=60A5FA)
-![OOP](https://img.shields.io/badge/OOP-101B32?style=for-the-badge)
-![SOLID](https://img.shields.io/badge/SOLID-101B32?style=for-the-badge)
-![Modular Architecture](https://img.shields.io/badge/Modular_Architecture-101B32?style=for-the-badge)
+![System Design](https://img.shields.io/badge/System_Design-2563EB?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-5350A0?style=for-the-badge)
+![SOLID](https://img.shields.io/badge/SOLID-9A6700?style=for-the-badge)
+![Modular Architecture](https://img.shields.io/badge/Modular_Architecture-0F766E?style=for-the-badge)
 
 ## How I approach engineering
 
@@ -108,12 +108,17 @@ final class EngineeringMindset
 
 <div align="center">
   <a href="https://github.com/itsparsa-dev">
-    <img width="54%" align="top" alt="Parsa's GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=itsparsa-dev&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true" />
+    <img width="54%" align="top" alt="Parsa's GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=itsparsa-dev&amp;show_icons=true&amp;theme=tokyonight&amp;bg_color=101B32&amp;title_color=FBBF24&amp;icon_color=38BDF8&amp;text_color=E2E8F0&amp;hide_border=true&amp;include_all_commits=true" />
   </a>
+
+  <!--
   <a href="https://github.com/itsparsa-dev?tab=repositories">
-    <img width="43%" align="top" alt="Most-used languages in public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=itsparsa-dev&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=6" />
+    <img width="43%" align="top" alt="Most-used languages in public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=itsparsa-dev&amp;layout=compact&amp;theme=tokyonight&amp;bg_color=101B32&amp;title_color=67E8F9&amp;text_color=E2E8F0&amp;hide_border=true&amp;langs_count=6" />
   </a>
+-->
+  
 </div>
+
 
 <!--
 ### 🏆 GitHub achievements
